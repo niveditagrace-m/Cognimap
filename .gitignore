@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Build files
+dist/
+build/
+
+# Environment files (VERY IMPORTANT)
+.env
+.env.*
+frontend/.env
+backend/.env
+
+# Logs
+logs/
+*.log
+
+# OS / Editor
+.vscode/
+.idea/
+.DS_Store
